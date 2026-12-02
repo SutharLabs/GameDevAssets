@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "id": "urban-street-cc0",
+  "version": "0.1.0",
+  "title": "Urban Street Props",
+  "description": "Three static street and rooftop props with embedded PBR textures.",
+  "license": "CC0-1.0",
+  "dependencies": [],
+  "coordinate_system": {
+    "handedness": "right",
+    "units": "metres",
+    "up": "+Y"
+  },
+  "assets": [
+    {
+      "id": "roller-shutter-door",
+      "path": "runtime/rollershutter_door.glb",
+      "bytes": 229000,
+      "sha256": "3df6cbcf9eda0005744783f92e6861cc4769ea8832d88395a1d209ef0f42c111",
+      "triangles": 552,
+      "materials": 1,
+      "bounds_m": {"min": [-0.54, 0.000002, -0.001], "max": [0.54, 2.399976, 0.299086]},
+      "origin_m": [0, 0, 0],
+      "pivot": "Bottom centre, about one millimetre inside the shallow edge of the door.",
+      "textures": [
+        {"name": "rollershutter_door_diff", "dimensions_px": [512, 512], "channels": "sRGB base color", "sha256": "c48dbe8dd0a95dea17dbd042f123b379aa42607dea50bed817cf4bb16af1f285"},
+        {"name": "rollershutter_door_nor_gl", "dimensions_px": [512, 512], "channels": "Linear tangent-space normal, +Y", "sha256": "12d6a3d6aec80afc95e1ed7e6a0fd6a4d03fb8274ba308689def439d8ff634ff"},
+        {"name": "rollershutter_door_metal-rollershutter_door_rough", "dimensions_px": [512, 512], "channels": "Linear RGB: occlusion, roughness, metallic", "sha256": "883da57728473ec0c32371afe1381d2d7fdf32300d825f15c7286764b82b2020"}
+      ],
+      "provenance": {
+        "author": "MP",
+        "publisher": "Poly Haven",
+        "asset_url": "https://polyhaven.com/a/rollershutter_door",
+        "source_manifest_url": "https://api.polyhaven.com/files/rollershutter_door",
+        "license_url": "https://polyhaven.com/license",
+        "source_variant": "1K glTF, clean steel",
+        "changes": "Selected the clean variant, embedded the maps resampled to 512 pixels and tuned the metallic, roughness and occlusion factors. Kept the game's separate placement and scaling out of the model."
+      }
+    },
+    {
+      "id": "rooftop-water-tank",
+      "path": "runtime/rooftop_water_tank.glb",
+      "bytes": 539632,
+      "sha256": "e6ba2b188bfa33828dab05f6d9d14b77be945bcb980466de4e816f86fe595fe6",
+      "triangles": 368,
+      "materials": 4,
+      "bounds_m": {"min": [-0.83, 0.0, -0.83], "max": [0.83, 2.806566, 0.888183]},
+      "origin_m": [0, 0, 0],
+      "pivot": "Original floor-level centre of the support frame.",
+      "textures": [
+        {"name": "concrete", "dimensions_px": [512, 512], "channels": "sRGB base color for the stone pads", "sha256": "3c2b8870d54e3205ebee7a5ce4d0d398bad6a51ab3e3d5ab49e0b3f98d9fdc7f"},
+        {"name": "wood", "dimensions_px": [512, 512], "channels": "sRGB base color for the timber cradle", "sha256": "456f4b2c45d11f7e9429fcbb93ebc98c508f8951ddd0e6a835cc072900b07eab"}
+      ],
+      "provenance": {
+        "author": "3D Assets",
+        "publisher": "3DAssets.dev",
+        "asset_url": "https://3dassets.dev/assets/indian-bazaar-street-and-temple-rooftop-water-tank-c4ec1b54",
+        "source_download_url": "https://cdn.3dassets.dev/assets/36532/v1/model.glb",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "acquired_source_sha256": "9e17191afd557e060b36230742088a0393ea93945e9179720af5abba373cd1e4",
+        "source_variant": "Indian Bazaar Street and Temple v1",
+        "changes": "Re-exported with unquantized mesh buffers and embedded PNG maps. Kept the source scene scale and pivot.",
+        "production_note": "The publisher reports AI-assisted production and identifies the concrete and timber maps as procedural."
+      }
+    },
+    {
+      "id": "rooftop-condenser-pair",
+      "path": "runtime/rooftop_condenser_pair.glb",
+      "bytes": 128212,
+      "sha256": "cbc60e0c297a26000741c380fee3eb0bd3ee8e803af0ebc54d51c5bb5f810ea4",
+      "triangles": 316,
+      "materials": 1,
+      "bounds_m": {"min": [-1.4, 0.000085, -1.400064], "max": [1.4, 1.199915, 0.400064]},
+      "origin_m": [0, 0, 0],
+      "pivot": "Original floor-level pivot, about 0.5 m forward of the bounds midpoint on Z.",
+      "textures": [
+        {"name": "rooftop_props0_color", "dimensions_px": [512, 160], "channels": "sRGB base color", "sha256": "0be687a3a8c7074411f594682e394bec879618a9076b8aa8840056307784de0d"},
+        {"name": "rooftop_props0_normal", "dimensions_px": [512, 160], "channels": "Linear tangent-space normal, +Y", "sha256": "b97cda0b944392488d710293d77082faf977a897ae14a63ecda57d7e259f67e4"},
+        {"name": "rooftop_props0_orm", "dimensions_px": [512, 160], "channels": "Linear RGB: occlusion, roughness, metallic", "sha256": "11208434fc0557bceac3468952a034d242ee4d46a8210c571f1fabab655ccc78"}
+      ],
+      "optional_gltf_extensions": ["KHR_materials_specular"],
+      "provenance": {
+        "author": "Tevy",
+        "publisher": "Tevy",
+        "asset_url": "https://tevy.dev/models/rooftop-condenser-pair",
+        "source_download_url": "https://tevy.dev/models/rooftop-condenser-pair/v1/lod0.glb",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "acquired_source_sha256": "553c1b86dfcede9d763dbf9fcf23cfb7a166bab19e992430209b9489923c2cbc",
+        "source_variant": "v1 LOD0",
+        "changes": "Re-exported with regular mesh buffers and embedded PNG maps. Kept the source scene scale and pivot."
+      }
+    }
+  ]
+}

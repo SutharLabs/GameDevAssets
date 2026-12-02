@@ -1,5 +1,9 @@
-*.png filter=lfs diff=lfs merge=lfs -text
-*.pbf filter=lfs diff=lfs merge=lfs -text
-*.glb filter=lfs diff=lfs merge=lfs -text
+* text=auto eol=lf
+*.glb -text
+*.png -text
+*.jpg -text
+*.jpeg -text
+*.webp -text
 *.blend filter=lfs diff=lfs merge=lfs -text
 *.uasset filter=lfs diff=lfs merge=lfs -text
+*.pbf filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "library": "GameDevAssets",
+  "packs": [
+    {
+      "id": "urban-street-cc0",
+      "version": "0.1.0",
+      "title": "Urban Street Props",
+      "license": "CC0-1.0",
+      "asset_count": 3,
+      "dependencies": [],
+      "manifest": "packs/urban-street-cc0/asset.json",
+      "artifact": {
+        "filename": "urban-street-cc0-v0.1.0.zip",
+        "bytes": 912650,
+        "sha256": "138bd8a65c235147e37d4cc4817da3e95b23bda7387573a32e5830758f60961b"
+      }
+    }
+  ]
+}

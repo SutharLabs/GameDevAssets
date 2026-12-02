@@ -1,0 +1,7 @@
+# Asset sources
+
+- **Roller shutter door** by MP through Poly Haven. The portable GLB comes from the clean steel 1K glTF variant. Maps were resampled to 512 × 512 and embedded. The portable material adjusts metallic, roughness and occlusion factors. [Original model](https://polyhaven.com/a/rollershutter_door) · [Publisher file manifest](https://api.polyhaven.com/files/rollershutter_door) · [CC0 declaration](https://polyhaven.com/license)
+- **Rooftop Water Tank on Frame** by 3D Assets, from *Indian Bazaar Street and Temple*. The publisher reports AI-assisted production and procedural maps. The portable GLB re-exports the mesh and embedded maps with regular buffers and PNG textures. [Original model and license declaration](https://3dassets.dev/assets/indian-bazaar-street-and-temple-rooftop-water-tank-c4ec1b54) · [Pinned upstream v1](https://cdn.3dassets.dev/assets/36532/v1/model.glb)
+- **Rooftop Condenser Pair** by Tevy. The portable GLB re-exports the v1 LOD0 mesh and embedded maps with regular buffers and PNG textures. [Original model and license declaration](https://tevy.dev/models/rooftop-condenser-pair) · [Pinned upstream v1 LOD0](https://tevy.dev/models/rooftop-condenser-pair/v1/lod0.glb)
+
+The GLBs in this pack are the portable third-party derivatives recorded in Aamchi Mumbai's asset provenance. The licence applies to the assets described here. Rights for separately owned library documentation, original game work and other packs follow their own terms. [CC0 1.0 legal code](LICENSE)
