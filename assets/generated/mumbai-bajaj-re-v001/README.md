@@ -1,0 +1,13 @@
+# Mumbai Bajaj RE auto-rickshaw
+
+`Rickshaw.glb` is the original model for Ranwar’s black-and-yellow Bajaj RE. The canopy, open passenger compartment, analog instruments, fare meter, handlebar controls, rear bench, and stamped wheels are modeled on the late RE. The game uses the existing `Rickshaw` asset identity and steering and seating coordinates.
+
+The angled, fluted round lamps use clear convex glass and thin steel bezels in a shaped charcoal carrier. The embedded surface maps are original and the registration plate is fictional. [Bajaj RE gallery and product specifications](https://www.bajajauto.com/three-wheelers/re) · [Bandra street photograph](https://commons.wikimedia.org/wiki/File:Linking_road_Bandra(Mumbai).jpg)
+
+A low, flat steel guard on the right connects the middle stanchion to the rear quarter. The left boarding opening is clear. A tall electronic meter stands on two scuttle brackets at the left windshield jamb. A large red fare field sits above the smaller time and distance fields. The dimensions of the guard and auto-meter case were fitted from photographs. [Mumbai right-side photograph](https://commons.wikimedia.org/wiki/File:RickshawGas.JPG) · [IIT Bombay passenger-view photograph](https://dsource.in/dcontent/idc-archive/collection/view-pdf.php?file=doc%2Fidc-naveen-singh-rawat-drs-report.pdf#page=24) · [Maharashtra Motor Vehicles Rules, rule 143](https://transport.maharashtra.gov.in/site/upload/gr/the%20maharashtra%20motor%20vehicles%20rules%2C%201989.pdf#page=83)
+
+The GLB has blank meter windows. The Windows gameplay vehicle renders the active fare, waiting time and distance as red segments inside those windows. [MMRTA auto-rickshaw tariff card](https://transport.maharashtra.gov.in/Site/Upload/GR/Autorickshaw_Tariff_Card.pdf)
+
+The single windshield arm pivots from an offset spindle below the glass. It parks diagonally across the front and uses a 78-degree modeled sweep. `Rickshaw.glb` includes the parked arm. `RickshawDriving.glb` keeps the fixed spindle, and `RickshawWiperFront.glb` and `Rickshaw-wipers.json` provide the pivot-local geometry and sweep data in Unreal coordinates. [Bajaj factory photo of the black-and-yellow RE](https://bau-p-001.sitecorecontenthub.cloud/api/public/content/prod-193488-update-on-28--10-re-gallary01) · [Bajaj RE parts catalogue, plate 64](https://s3cf792cad773e861.jimcontent.com/download/version/1611995957/module/15138114522/name/2011%20Bajaj%20re205%20auto%20rickshaw%20service%20manual.pdf)
+
+To rebuild the geometry from the game source, run `unreal/Tools/export_ranwar_vehicles.gd` through the pinned Godot editor. The Unreal detailed vehicle importer uses this copy to update `/Game/Ranwar/Vehicles/Rickshaw`.
