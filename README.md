@@ -2,6 +2,8 @@
 
 A catalog of reusable game assets from SutharLabs. Packs include portable files, a manifest, and the applicable licenses and source notices.
 
+Follow the [development update workflow](docs/DEVELOPMENT_UPDATES.md) when adding, revising, or adopting an asset.
+
 | Pack | Version | Contents | Asset license |
 | --- | --- | --- | --- |
 | [Urban Street Props](packs/urban-street-cc0/README.md) | 0.1.0 | Roller shutter door, framed water tank, rooftop condenser pair | CC0 1.0 |
