@@ -2,7 +2,7 @@
 
 A catalog of reusable game assets from SutharLabs. Packs include portable files, a manifest, and the applicable licenses and source notices.
 
-Follow the [development update workflow](docs/DEVELOPMENT_UPDATES.md) when adding, revising, or adopting an asset.
+Follow the [development update workflow](docs/DEVELOPMENT_UPDATES.md) when adding, revising, or adopting an asset. Use the [patch guide](docs/PATCH_GUIDE.md) to apply or prepare a branch patch ZIP.
 
 | Pack | Version | Contents | Asset license |
 | --- | --- | --- | --- |

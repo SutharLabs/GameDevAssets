@@ -1,6 +1,6 @@
 # Development updates
 
-Use this checklist in any session that creates, revises, or adopts an asset. Start with the current editable source, the asset's rights record, and the pack version pinned by any game using it.
+Use this checklist in any session that creates, revises, or adopts an asset. Start with the current editable source, the asset's rights record, and the pack version pinned by any game using it. Use the [patch guide](PATCH_GUIDE.md) when restoring or preparing a branch patch ZIP.
 
 ## Decide where the asset belongs
 
