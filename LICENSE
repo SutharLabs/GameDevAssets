@@ -1,0 +1,19 @@
+Copyright (c) 2026 SutharLabs. All Rights Reserved.
+
+PRIVATE / PROPRIETARY REPOSITORY LICENSE
+
+This repository (`GameDevAssets`) is a private, internal asset library maintained by SutharLabs for authorized SutharLabs projects and contributors.
+
+1. Scope and Restrictions
+Except as expressly permitted by an applicable pack-level license below or by prior written permission from SutharLabs, you may not copy, publish, redistribute, sublicense, sell, or make available this repository or any portion of its contents to any third party or public repository.
+
+2. Pack-Level and Third-Party Licenses
+Individual asset packs in this repository may carry their own license and attribution files, which govern those specific files:
+- Portable packs under `packs/` (for example, `packs/urban-street-cc0/`) are governed by the `LICENSE` and `NOTICE.md` files located inside each pack directory.
+- Unreal Engine, Fab, and MetaHuman packages under `unreal-packs/` remain subject to their respective Epic Games / Fab Standard / MetaHuman license agreements, which permit incorporation into authorized SutharLabs projects and prohibit standalone redistribution.
+
+3. Repository Tooling and Metadata
+Scripts, schemas, manifests, and documentation authored by SutharLabs in this repository are proprietary to SutharLabs and licensed solely for internal SutharLabs use.
+
+4. Disclaimer
+THIS REPOSITORY AND ITS CONTENTS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
