@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "library": "GameDevAssets",
+  "scope": "personal-unreal-library",
+  "packs": [
+    {
+      "id": "AdvancedGlassPack",
+      "engine": "UE 5.8",
+      "file_count": 118,
+      "bytes": 93610559
+    },
+    {
+      "id": "Materials_Frabric",
+      "engine": "UE 5.8",
+      "file_count": 69,
+      "bytes": 1028877729
+    },
+    {
+      "id": "oa_shirt_03",
+      "engine": "UE 5.8",
+      "file_count": 1,
+      "bytes": 418189971,
+      "archive": "oa_shirt_03/oa_shirt_03.mhpkg",
+      "sha256": "72e18a1c314cbc621733691ed7c92caab2859f553fe3823e1858a03f4f1abf4c"
+    },
+    {
+      "id": "Shirt_02",
+      "engine": "UE 5.8",
+      "file_count": 29,
+      "bytes": 278343299
+    },
+    {
+      "id": "WaterMaterials",
+      "engine": "UE 5.8",
+      "file_count": 107,
+      "bytes": 91003274
+    }
+  ]
+}
