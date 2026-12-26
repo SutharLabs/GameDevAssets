@@ -7,6 +7,8 @@ Follow the [development update workflow](docs/DEVELOPMENT_UPDATES.md) when addin
 | Pack | Version | Contents | Asset license |
 | --- | --- | --- | --- |
 | [Urban Street Props](packs/urban-street-cc0/README.md) | 0.1.0 | Roller shutter door, framed water tank, rooftop condenser pair | CC0 1.0 |
+| [Mumbai Timber Stairs and Veranda Railings](packs/mumbai-timber-stairs-v001/README.md) | 0.1.0 | Open timber flight, tread, stringer, landing and three railing modules | SutharLabs internal |
+| [Mumbai Metal Terrace Covers and Grilles](packs/mumbai-metal-terrace-v001/README.md) | 0.1.0 | Corrugated sheet, plated post, beam, purlin, rafter, flashing, drip edge and flat grille | SutharLabs internal |
 
 ## Use a pack
 

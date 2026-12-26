@@ -1,0 +1,479 @@
+{
+  "schema_version": 1,
+  "id": "mumbai-timber-stairs-v001",
+  "version": "0.1.0",
+  "title": "Mumbai Timber Stairs and Veranda Railings",
+  "description": "Separate timber stair, landing and railing GLBs with embedded, original weathered PBR maps.",
+  "license": "LicenseRef-SutharLabs-Internal",
+  "dependencies": [],
+  "coordinate_system": {
+    "handedness": "right",
+    "units": "metres",
+    "up": "+Y",
+    "ascent": "+X"
+  },
+  "assembly": {
+    "steps": 8,
+    "rise_m": 0.17,
+    "going_m": 0.27,
+    "run_m": 2.16,
+    "total_rise_m": 1.36,
+    "slope_degrees": 32.196,
+    "clear_width_m": 1.1,
+    "landing_depth_m": 1.2,
+    "board_thickness_m": 0.054,
+    "handrail_centre_height_m": 0.98,
+    "handrail_width_m": 0.086,
+    "newel_width_m": 0.094,
+    "side_rail_centres_glb_z_m": [
+      0.5970000000000001,
+      -0.5970000000000001
+    ],
+    "upper_landing_anchor_m": [
+      2.16,
+      1.36,
+      0
+    ],
+    "flight_ramp_glb_corners_m": [
+      [
+        0.0,
+        0.0,
+        0.55
+      ],
+      [
+        2.16,
+        1.36,
+        0.55
+      ],
+      [
+        2.16,
+        1.36,
+        -0.55
+      ],
+      [
+        0.0,
+        0.0,
+        -0.55
+      ]
+    ],
+    "collision_policy": "Use the ramp or per-tread walk surfaces plus landing and side-guard primitives in the game."
+  },
+  "assets": [
+    {
+      "id": "stair-flight",
+      "path": "runtime/stair-flight.glb",
+      "bytes": 381952,
+      "sha256": "383ffb2bf9e1ce52d3c9796408f7121cae8bb52aaebb50b0521a20e7b731d5ee",
+      "triangles": 560,
+      "materials": 2,
+      "bounds_m": {
+        "min": [
+          -0.005213,
+          0,
+          -0.62
+        ],
+        "max": [
+          2.201213,
+          1.36,
+          0.62
+        ]
+      },
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "pivot": "First tread centre at approach grade.",
+      "textures": [
+        {
+          "name": "Worn_Timber_Treads_BaseColor",
+          "dimensions_px": [
+            384,
+            384
+          ],
+          "channels": "sRGB base color",
+          "sha256": "5fb23bc2b806a5163e9db70447e54b4a681fe8128e5b122268e1bb2b28e7658b"
+        },
+        {
+          "name": "Timber_Roughness",
+          "dimensions_px": [
+            384,
+            384
+          ],
+          "channels": "Linear G roughness, B metallic",
+          "sha256": "5718aa05c1a04c28c4e0fdf6f929c6942ee16e58bf579ab01fd83cc1d8dcb780"
+        },
+        {
+          "name": "Weathered_Timber_Frame_BaseColor",
+          "dimensions_px": [
+            384,
+            384
+          ],
+          "channels": "sRGB base color",
+          "sha256": "bf1d46a1f37ae8847c3043f719cfc0d9cf894a62c6d33d439a0d1abef576a1f6"
+        }
+      ],
+      "optional_gltf_extensions": [],
+      "provenance": {
+        "author": "SutharLabs",
+        "source": "source/timber_stairs_geometry.py",
+        "material_source": "source/build_timber_stairs.py",
+        "license": "LicenseRef-SutharLabs-Internal"
+      }
+    },
+    {
+      "id": "stair-tread",
+      "path": "runtime/stair-tread.glb",
+      "bytes": 218032,
+      "sha256": "23c016f799e057c6adbe9cb3c768d24c3492bf7e8efc91db03a0f8f0565ae623",
+      "triangles": 28,
+      "materials": 1,
+      "bounds_m": {
+        "min": [
+          0,
+          -0.054,
+          -0.5675
+        ],
+        "max": [
+          0.298,
+          0,
+          0.5675
+        ]
+      },
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "pivot": "Leading edge centre at tread top.",
+      "textures": [
+        {
+          "name": "Worn_Timber_Treads_BaseColor",
+          "dimensions_px": [
+            384,
+            384
+          ],
+          "channels": "sRGB base color",
+          "sha256": "5fb23bc2b806a5163e9db70447e54b4a681fe8128e5b122268e1bb2b28e7658b"
+        },
+        {
+          "name": "Timber_Roughness",
+          "dimensions_px": [
+            384,
+            384
+          ],
+          "channels": "Linear G roughness, B metallic",
+          "sha256": "5718aa05c1a04c28c4e0fdf6f929c6942ee16e58bf579ab01fd83cc1d8dcb780"
+        }
+      ],
+      "optional_gltf_extensions": [],
+      "provenance": {
+        "author": "SutharLabs",
+        "source": "source/timber_stairs_geometry.py",
+        "material_source": "source/build_timber_stairs.py",
+        "license": "LicenseRef-SutharLabs-Internal"
+      }
+    },
+    {
+      "id": "stair-stringer",
+      "path": "runtime/stair-stringer.glb",
+      "bytes": 202672,
+      "sha256": "613de009793a660119ff390300eef742c996936b7afd0c81f2adefc828e4efc8",
+      "triangles": 28,
+      "materials": 1,
+      "bounds_m": {
+        "min": [
+          -0.005213,
+          0.013381,
+          -0.039
+        ],
+        "max": [
+          2.201213,
+          1.309119,
+          0.039
+        ]
+      },
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "pivot": "Flight toe datum on the stringer centre plane.",
+      "textures": [
+        {
+          "name": "Weathered_Timber_Frame_BaseColor",
+          "dimensions_px": [
+            384,
+            384
+          ],
+          "channels": "sRGB base color",
+          "sha256": "bf1d46a1f37ae8847c3043f719cfc0d9cf894a62c6d33d439a0d1abef576a1f6"
+        },
+        {
+          "name": "Timber_Roughness",
+          "dimensions_px": [
+            384,
+            384
+          ],
+          "channels": "Linear G roughness, B metallic",
+          "sha256": "5718aa05c1a04c28c4e0fdf6f929c6942ee16e58bf579ab01fd83cc1d8dcb780"
+        }
+      ],
+      "optional_gltf_extensions": [],
+      "provenance": {
+        "author": "SutharLabs",
+        "source": "source/timber_stairs_geometry.py",
+        "material_source": "source/build_timber_stairs.py",
+        "license": "LicenseRef-SutharLabs-Internal"
+      }
+    },
+    {
+      "id": "stair-landing",
+      "path": "runtime/stair-landing.glb",
+      "bytes": 369984,
+      "sha256": "0abaefc0f9e8eb5b98d6d2148377d5a66a538220faacdd894c2fff681ac3ccf6",
+      "triangles": 364,
+      "materials": 2,
+      "bounds_m": {
+        "min": [
+          0,
+          -0.178,
+          -0.644
+        ],
+        "max": [
+          1.2,
+          0,
+          0.644
+        ]
+      },
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "pivot": "Near edge centre at deck top.",
+      "textures": [
+        {
+          "name": "Worn_Timber_Treads_BaseColor",
+          "dimensions_px": [
+            384,
+            384
+          ],
+          "channels": "sRGB base color",
+          "sha256": "5fb23bc2b806a5163e9db70447e54b4a681fe8128e5b122268e1bb2b28e7658b"
+        },
+        {
+          "name": "Timber_Roughness",
+          "dimensions_px": [
+            384,
+            384
+          ],
+          "channels": "Linear G roughness, B metallic",
+          "sha256": "5718aa05c1a04c28c4e0fdf6f929c6942ee16e58bf579ab01fd83cc1d8dcb780"
+        },
+        {
+          "name": "Weathered_Timber_Frame_BaseColor",
+          "dimensions_px": [
+            384,
+            384
+          ],
+          "channels": "sRGB base color",
+          "sha256": "bf1d46a1f37ae8847c3043f719cfc0d9cf894a62c6d33d439a0d1abef576a1f6"
+        }
+      ],
+      "optional_gltf_extensions": [],
+      "provenance": {
+        "author": "SutharLabs",
+        "source": "source/timber_stairs_geometry.py",
+        "material_source": "source/build_timber_stairs.py",
+        "license": "LicenseRef-SutharLabs-Internal"
+      }
+    },
+    {
+      "id": "stair-rail-left",
+      "path": "runtime/stair-rail-left.glb",
+      "bytes": 440604,
+      "sha256": "dd86dc2c4e895ffe39f559c5e8452a1ebd5adb02ee2ca19d9186c1f49830e06d",
+      "triangles": 1460,
+      "materials": 2,
+      "bounds_m": {
+        "min": [
+          -0.017583,
+          0.028333,
+          0.55
+        ],
+        "max": [
+          2.177583,
+          2.408667,
+          0.644
+        ]
+      },
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "pivot": "Flight toe datum with the left offset built in.",
+      "textures": [
+        {
+          "name": "Aged_Varnish_Rails_BaseColor",
+          "dimensions_px": [
+            384,
+            384
+          ],
+          "channels": "sRGB base color",
+          "sha256": "b030950c192524bbe3a565a422125955609e0c1d74cf3154160aca1cb303ac62"
+        },
+        {
+          "name": "Timber_Roughness",
+          "dimensions_px": [
+            384,
+            384
+          ],
+          "channels": "Linear G roughness, B metallic",
+          "sha256": "5718aa05c1a04c28c4e0fdf6f929c6942ee16e58bf579ab01fd83cc1d8dcb780"
+        },
+        {
+          "name": "Weathered_Timber_Frame_BaseColor",
+          "dimensions_px": [
+            384,
+            384
+          ],
+          "channels": "sRGB base color",
+          "sha256": "bf1d46a1f37ae8847c3043f719cfc0d9cf894a62c6d33d439a0d1abef576a1f6"
+        }
+      ],
+      "optional_gltf_extensions": [],
+      "provenance": {
+        "author": "SutharLabs",
+        "source": "source/timber_stairs_geometry.py",
+        "material_source": "source/build_timber_stairs.py",
+        "license": "LicenseRef-SutharLabs-Internal"
+      }
+    },
+    {
+      "id": "stair-rail-right",
+      "path": "runtime/stair-rail-right.glb",
+      "bytes": 440612,
+      "sha256": "d1136c1490414d3e5b7abcf2d59d3cc6e11df1ff9b36c2a20ce6e26691d6424b",
+      "triangles": 1460,
+      "materials": 2,
+      "bounds_m": {
+        "min": [
+          -0.017583,
+          0.028333,
+          -0.644
+        ],
+        "max": [
+          2.177583,
+          2.408667,
+          -0.55
+        ]
+      },
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "pivot": "Flight toe datum with the right offset built in.",
+      "textures": [
+        {
+          "name": "Aged_Varnish_Rails_BaseColor",
+          "dimensions_px": [
+            384,
+            384
+          ],
+          "channels": "sRGB base color",
+          "sha256": "b030950c192524bbe3a565a422125955609e0c1d74cf3154160aca1cb303ac62"
+        },
+        {
+          "name": "Timber_Roughness",
+          "dimensions_px": [
+            384,
+            384
+          ],
+          "channels": "Linear G roughness, B metallic",
+          "sha256": "5718aa05c1a04c28c4e0fdf6f929c6942ee16e58bf579ab01fd83cc1d8dcb780"
+        },
+        {
+          "name": "Weathered_Timber_Frame_BaseColor",
+          "dimensions_px": [
+            384,
+            384
+          ],
+          "channels": "sRGB base color",
+          "sha256": "bf1d46a1f37ae8847c3043f719cfc0d9cf894a62c6d33d439a0d1abef576a1f6"
+        }
+      ],
+      "optional_gltf_extensions": [],
+      "provenance": {
+        "author": "SutharLabs",
+        "source": "source/timber_stairs_geometry.py",
+        "material_source": "source/build_timber_stairs.py",
+        "license": "LicenseRef-SutharLabs-Internal"
+      }
+    },
+    {
+      "id": "veranda-rail",
+      "path": "runtime/veranda-rail.glb",
+      "bytes": 458164,
+      "sha256": "bb881352b55bc2e350790f649b8d9080f5d97aaf17771f8f7098c16c7c83d4c2",
+      "triangles": 1768,
+      "materials": 2,
+      "bounds_m": {
+        "min": [
+          -0.002,
+          0,
+          -0.047
+        ],
+        "max": [
+          1.202,
+          1.077,
+          0.047
+        ]
+      },
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "pivot": "First end on the rail centre plane at deck height.",
+      "textures": [
+        {
+          "name": "Aged_Varnish_Rails_BaseColor",
+          "dimensions_px": [
+            384,
+            384
+          ],
+          "channels": "sRGB base color",
+          "sha256": "b030950c192524bbe3a565a422125955609e0c1d74cf3154160aca1cb303ac62"
+        },
+        {
+          "name": "Timber_Roughness",
+          "dimensions_px": [
+            384,
+            384
+          ],
+          "channels": "Linear G roughness, B metallic",
+          "sha256": "5718aa05c1a04c28c4e0fdf6f929c6942ee16e58bf579ab01fd83cc1d8dcb780"
+        },
+        {
+          "name": "Weathered_Timber_Frame_BaseColor",
+          "dimensions_px": [
+            384,
+            384
+          ],
+          "channels": "sRGB base color",
+          "sha256": "bf1d46a1f37ae8847c3043f719cfc0d9cf894a62c6d33d439a0d1abef576a1f6"
+        }
+      ],
+      "optional_gltf_extensions": [],
+      "provenance": {
+        "author": "SutharLabs",
+        "source": "source/timber_stairs_geometry.py",
+        "material_source": "source/build_timber_stairs.py",
+        "license": "LicenseRef-SutharLabs-Internal"
+      }
+    }
+  ]
+}

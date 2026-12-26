@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "id": "mumbai-metal-terrace-v001",
+  "version": "0.1.0",
+  "title": "Mumbai Metal Terrace Covers and Grilles",
+  "description": "Individual fit-ready covering, bearing and straight metal grille GLBs.",
+  "license": "LicenseRef-SutharLabs-Internal",
+  "dependencies": [],
+  "coordinate_system": {
+    "handedness": "right",
+    "units": "metres",
+    "up": "+Y",
+    "streetward": "-Z"
+  },
+  "default_sheet": {
+    "width_m": 1.2,
+    "depth_m": 2.4,
+    "rise_to_rear_m": 0.2,
+    "ribs": 8
+  },
+  "assets": [
+    {
+      "id": "corrugated-roof-panel",
+      "path": "runtime/corrugated-roof-panel.glb",
+      "bytes": 18052,
+      "sha256": "8a9e4ec1c8f1fe4cd27784044070ae50f95ad61275c7485bf0ff63ef3f67607b",
+      "triangles": 324,
+      "materials": 1,
+      "bounds_m": {
+        "min": [
+          0.0,
+          -0.2,
+          -2.4
+        ],
+        "max": [
+          1.2,
+          0.025,
+          0
+        ]
+      },
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "pivot": "Rear-left underside of roofing sheet.",
+      "textures": [],
+      "optional_gltf_extensions": [],
+      "provenance": {
+        "author": "SutharLabs",
+        "source": "source/metal_terrace_geometry.py",
+        "license": "LicenseRef-SutharLabs-Internal"
+      }
+    },
+    {
+      "id": "post-with-plates",
+      "path": "runtime/post-with-plates.glb",
+      "bytes": 4712,
+      "sha256": "b3ad0f2e5e0d37024dbb6afe4dbb70f1104d7ac0cfd28e56bb8129c4e1a8bd4f",
+      "triangles": 36,
+      "materials": 2,
+      "bounds_m": {
+        "min": [
+          -0.062,
+          0,
+          -0.062
+        ],
+        "max": [
+          0.062,
+          1.96,
+          0.062
+        ]
+      },
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "pivot": "Centre of bearing plate at deck height.",
+      "textures": [],
+      "optional_gltf_extensions": [],
+      "provenance": {
+        "author": "SutharLabs",
+        "source": "source/metal_terrace_geometry.py",
+        "license": "LicenseRef-SutharLabs-Internal"
+      }
+    },
+    {
+      "id": "bearing-beam",
+      "path": "runtime/bearing-beam.glb",
+      "bytes": 2064,
+      "sha256": "8f7ee5d7c1f92f651ceb1ed762b138b13d300a8c5c66fdb03c79cdd64d1d972f",
+      "triangles": 12,
+      "materials": 1,
+      "bounds_m": {
+        "min": [
+          0,
+          0,
+          -0.0575
+        ],
+        "max": [
+          4.8,
+          0.095,
+          0.0575
+        ]
+      },
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "pivot": "Left end on the lower centreline.",
+      "textures": [],
+      "optional_gltf_extensions": [],
+      "provenance": {
+        "author": "SutharLabs",
+        "source": "source/metal_terrace_geometry.py",
+        "license": "LicenseRef-SutharLabs-Internal"
+      }
+    },
+    {
+      "id": "purlin",
+      "path": "runtime/purlin.glb",
+      "bytes": 2052,
+      "sha256": "7da7d6a7a7fae7e6affae370380381e159aabc17158c2671f1c0866b8ad00eda",
+      "triangles": 12,
+      "materials": 1,
+      "bounds_m": {
+        "min": [
+          0,
+          0,
+          -0.021
+        ],
+        "max": [
+          4.8,
+          0.032,
+          0.021
+        ]
+      },
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "pivot": "Left end on the lower centreline.",
+      "textures": [],
+      "optional_gltf_extensions": [],
+      "provenance": {
+        "author": "SutharLabs",
+        "source": "source/metal_terrace_geometry.py",
+        "license": "LicenseRef-SutharLabs-Internal"
+      }
+    },
+    {
+      "id": "sloped-rafter",
+      "path": "runtime/sloped-rafter.glb",
+      "bytes": 2068,
+      "sha256": "4fdfcd4628d5c3fea7a41609b8013bee373a850c3d9610c55981eceab0d14fe6",
+      "triangles": 12,
+      "materials": 1,
+      "bounds_m": {
+        "min": [
+          -0.023,
+          -0.262,
+          -2.4
+        ],
+        "max": [
+          0.023,
+          0,
+          0
+        ]
+      },
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "pivot": "Rear end on the upper centreline.",
+      "textures": [],
+      "optional_gltf_extensions": [],
+      "provenance": {
+        "author": "SutharLabs",
+        "source": "source/metal_terrace_geometry.py",
+        "license": "LicenseRef-SutharLabs-Internal"
+      }
+    },
+    {
+      "id": "wall-flashing",
+      "path": "runtime/wall-flashing.glb",
+      "bytes": 2508,
+      "sha256": "5bd4dfafda92bbe9c626235bcd2339797a569c2310370e78d9b9555c48ccf4f6",
+      "triangles": 20,
+      "materials": 1,
+      "bounds_m": {
+        "min": [
+          0,
+          -0.106,
+          -0.2
+        ],
+        "max": [
+          4.8,
+          0.029,
+          0.106
+        ]
+      },
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "pivot": "Left end at the datum of the roof's rear edge.",
+      "textures": [],
+      "optional_gltf_extensions": [],
+      "provenance": {
+        "author": "SutharLabs",
+        "source": "source/metal_terrace_geometry.py",
+        "license": "LicenseRef-SutharLabs-Internal"
+      }
+    },
+    {
+      "id": "front-drip-edge",
+      "path": "runtime/front-drip-edge.glb",
+      "bytes": 2944,
+      "sha256": "37635585870b439074158dc66960eb8f44923658768b541d804eba271f2992ac",
+      "triangles": 28,
+      "materials": 1,
+      "bounds_m": {
+        "min": [
+          0,
+          -0.065,
+          -0.022
+        ],
+        "max": [
+          4.8,
+          0.002,
+          0.068
+        ]
+      },
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "pivot": "Left end at the datum of the roof's front edge.",
+      "textures": [],
+      "optional_gltf_extensions": [],
+      "provenance": {
+        "author": "SutharLabs",
+        "source": "source/metal_terrace_geometry.py",
+        "license": "LicenseRef-SutharLabs-Internal"
+      }
+    },
+    {
+      "id": "flat-window-grille",
+      "path": "runtime/flat-window-grille.glb",
+      "bytes": 17232,
+      "sha256": "fff87a5123fc1565a93a2ed9fcfe64db6e96fbb5137344830090e464ecac5565",
+      "triangles": 228,
+      "materials": 1,
+      "bounds_m": {
+        "min": [
+          -0.022,
+          0,
+          -0.018
+        ],
+        "max": [
+          1.472,
+          1.6,
+          0.038
+        ]
+      },
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "pivot": "Lower-left corner on the guards' centre plane.",
+      "textures": [],
+      "optional_gltf_extensions": [],
+      "provenance": {
+        "author": "SutharLabs",
+        "source": "source/metal_terrace_geometry.py",
+        "license": "LicenseRef-SutharLabs-Internal"
+      }
+    }
+  ]
+}

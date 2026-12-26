@@ -15,6 +15,34 @@
         "bytes": 912650,
         "sha256": "138bd8a65c235147e37d4cc4817da3e95b23bda7387573a32e5830758f60961b"
       }
+    },
+    {
+      "id": "mumbai-timber-stairs-v001",
+      "version": "0.1.0",
+      "title": "Mumbai Timber Stairs and Veranda Railings",
+      "license": "LicenseRef-SutharLabs-Internal",
+      "asset_count": 7,
+      "dependencies": [],
+      "manifest": "packs/mumbai-timber-stairs-v001/asset.json",
+      "artifact": {
+        "filename": "mumbai-timber-stairs-v001-v0.1.0.zip",
+        "bytes": 2530522,
+        "sha256": "53b5e5eb9220523cc8846ca13704558e36a1b97180da210b8bad490d85b7f600"
+      }
+    },
+    {
+      "id": "mumbai-metal-terrace-v001",
+      "version": "0.1.0",
+      "title": "Mumbai Metal Terrace Covers and Grilles",
+      "license": "LicenseRef-SutharLabs-Internal",
+      "asset_count": 8,
+      "dependencies": [],
+      "manifest": "packs/mumbai-metal-terrace-v001/asset.json",
+      "artifact": {
+        "filename": "mumbai-metal-terrace-v001-v0.1.0.zip",
+        "bytes": 62551,
+        "sha256": "82f131c4e05cf8e59a95ea3c5cc884fca2f091986a4be3a5ad0ff9c20c16f296"
+      }
     }
   ]
 }
